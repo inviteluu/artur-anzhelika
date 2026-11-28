@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="hy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Արթուր & Անժելիկա — հարսանեկան հրավեր</title>
+<meta name="description" content="27.07.2027 · Հարսանեկան հրավեր">
+<meta name="theme-color" content="#d3e2ef">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Արթուր & Անժելիկա — հարսանեկան հրավեր">
+<meta property="og:description" content="27.07.2027 · Հարսանեկան հրավեր">
+<meta property="og:image" content="https://inviteluu.github.io/artur-anzhelika/img/og.jpg">
+<meta property="og:url" content="https://inviteluu.github.io/artur-anzhelika/hy/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Great+Vibes&family=Google+Sans:wght@400..700&family=Noto+Sans+Armenian:wdth,wght@62.5..100,300..800&family=Noto+Serif+Armenian:wdth,wght@62.5..100,200..600&family=Playpen+Sans:wght@300..700&display=swap">
+<link rel="stylesheet" href="../style.css?v=7">
+<script>window.ASSET_BASE = '../';</script>
+<script src="../data.js?v=7"></script>
+<script>
+  (function () {
+    var W = window.WEDDING || {};
+    document.documentElement.lang = W.lang || 'ru';
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  })();
+</script>
+</head>
+<body class="locked">
+<!-- «восковой мелок»: дрожащий контур и зерно для детских рисунков -->
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <filter id="crayon" x="-15%" y="-15%" width="130%" height="130%">
+    <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="2" seed="4" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G" result="w"/>
+    <feTurbulence type="fractalNoise" baseFrequency="2.2" numOctaves="1" seed="9" result="g"/>
+    <feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.4 1.75" result="gm"/>
+    <feComposite in="w" in2="gm" operator="in"/>
+  </filter>
+</svg>
+
+<div class="app" id="app">
+
+  <!-- 0. Створки: касание сердечка → наклейка отклеивается, створки раскрываются, внутри детское фото -->
+  <div class="gate" id="gate" role="button" tabindex="0" aria-label="Open">
+    <div class="g-room" id="gRoom">
+      <svg class="g-table" id="gTable" aria-hidden="true"></svg>
+      <div class="g-card" id="gCard">
+        <div class="panel l" id="panL"><div class="face front"><i class="dim"></i></div><div class="face back"><i class="dim"></i></div></div>
+        <div class="panel r" id="panR"><div class="face front"><i class="dim"></i></div><div class="face back"><i class="dim"></i></div></div>
+        <div class="seal" id="seal">
+          <svg viewBox="0 0 120 112" aria-hidden="true">
+            <defs><linearGradient id="hg" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#f38c9b"/><stop offset="1" stop-color="#df4f67"/></linearGradient></defs>
+            <path class="hb" d="M60 100 C38 82 10 64 10 37 C10 20 23 9 38 9 C48 9 56 15 60 23 C64 15 72 9 82 9 C97 9 110 20 110 37 C110 64 82 82 60 100 Z"/>
+            <path class="hf" fill="url(#hg)" d="M60 92 C41 77 18 61 18 38 C18 25 28 17 39 17 C48 17 55 23 60 31 C65 23 72 17 81 17 C92 17 102 25 102 38 C102 61 79 77 60 92 Z"/>
+            <path class="hl" d="M30 36 C30 29 35 25 41 25"/><circle class="hl2" cx="29" cy="45" r="2.2"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+    <div class="g-ui" id="gUi">
+      <p class="g-names hand" data-t="kids.gateNames"></p>
+      <p class="g-hint"><i class="dot"></i><span data-t="kids.gateHint"></span></p>
+    </div>
+  </div>
+
+  <!-- 1. Сцена стоит на месте, прокрутка ведёт: детский листок уезжает вверх → на голубом столе конверт,
+       клапан открывается, приглашение выезжает и ложится по центру -->
+  <section class="film" id="film">
+    <div class="stage table" id="stage">
+
+      <!-- конверт с приглашением (под детским листком) -->
+      <div class="env-front" id="envFront"><svg viewBox="0 0 340 230" preserveAspectRatio="none" aria-hidden="true"><path d="M0 230 L170 112 L340 230 M0 0 L150 124 M340 0 L190 124"/></svg></div>
+      <div class="flap" id="flap">
+        <div class="fl out"><span class="wax" id="wax">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><path class="wx" d="M50 4 C62 3 66 10 76 12 C88 15 90 26 95 36 C99 47 93 56 95 66 C96 78 86 83 78 90 C68 98 58 94 48 97 C36 99 30 91 20 87 C9 82 8 71 5 61 C2 50 8 42 6 32 C5 20 16 16 25 10 C33 5 40 5 50 4 Z"/><circle class="wr" cx="50" cy="50" r="31"/><path class="wh" d="M50 70 C40 62 30 55 31 44 C32 36 41 33 46 39 C48 41 49 43 50 45 C51 43 53 40 55 38 C61 33 70 37 69 45 C68 55 59 62 50 70 Z"/></svg>
+        </span></div>
+        <div class="fl in"></div>
+      </div>
+      <div class="card-move" id="cardMove">
+        <i class="card-sh"></i>
+        <div class="card invite paper" data-deckle="1.4">
+          <p class="script answer" data-t="answer"></p>
+          <p class="inv-names" id="invNames"><span class="nm" data-t="_.first"></span><span class="script amp">&amp;</span><span class="nm" data-t="_.second"></span></p>
+          <i class="rule"></i>
+          <p class="inv-txt" data-t="cardInvite" data-br></p>
+          <p class="small"><span data-t="_.dateDots"></span> · <span class="city" data-t="city"></span></p>
+        </div>
+      </div>
+      <p class="hold-cue" id="holdCue"><span data-t="ui.scroll"></span><i></i></p>
+
+      <!-- детская часть: листок, который видно в раскрытых створках -->
+      <div class="sheet" id="sheet">
+        <div class="doodles" id="ddA" data-set="a"></div>
+        <p class="hand k-ask" id="kAsk" data-t="kids.ask"></p>
+        <figure class="polaroid p-main" id="pMain"><i class="tape"></i><div class="crop"><img data-photo="kids" alt=""></div></figure>
+        <p class="hand k-tell" id="kTell" data-t="kids.tell" data-words></p>
+        <p class="k-cue" id="kCue"><span data-t="ui.scroll"></span><svg viewBox="0 0 40 60" aria-hidden="true"><path filter="url(#crayon)" d="M20 4 C16 20 24 32 20 52 M10 42 L20 54 L31 41"/></svg></p>
+        <svg class="tear" viewBox="0 0 400 40" preserveAspectRatio="none" aria-hidden="true"><path class="tear-sh" id="tearSh"/><path class="tear-p" id="tearPath"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Фото-карточки и письмо гостям -->
+  <section class="photos table" id="photos">
+    <figure class="print p1 slide" data-from="-1" data-r="-3"><img data-photo="hero" alt="" loading="lazy"><figcaption class="script" data-t="photoCaps.hero"></figcaption></figure>
+    <figure class="print p2 slide" data-from="1" data-r="3.5"><img data-photo="close" alt="" loading="lazy"><figcaption class="script" data-t="photoCaps.close"></figcaption></figure>
+    <div class="note slide" data-from="0" data-r="-1"><div class="note-in paper" data-deckle="1.2">
+      <p class="small" data-t="invite.title"></p>
+      <p class="note-txt" data-t="invite.text" data-br></p>
+      <p class="script sign"><span data-t="_.first"></span> &amp; <span data-t="_.second"></span></p>
+    </div></div>
+  </section>
+
+  <!-- 3. Отрывной календарь: листок накануне отрывается, под ним — наш день; ниже таймер -->
+  <section class="datesec table" id="datesec">
+    <div class="date-stage" id="dateStage">
+      <p class="small date-k" data-t="dateKicker"></p>
+      <div class="calendar" id="calendar">
+        <div class="bind"><i></i><i></i><i></i><i></i></div>
+        <div class="cal-sheet under paper"><p class="m" data-t="_.month"></p><p class="d" data-t="_.day"></p></div>
+        <div class="cal-sheet top paper" id="calTop"><p class="m" data-t="_.prevMonth"></p><p class="d" data-t="_.prevDay"></p></div>
+      </div>
+      <div class="count" id="count">
+        <p class="script" data-t="ui.countLabel"></p>
+        <div class="cells">
+          <div><b data-c="d">0</b><span data-t="ui.countUnits.0"></span></div>
+          <div><b data-c="h">00</b><span data-t="ui.countUnits.1"></span></div>
+          <div><b data-c="m">00</b><span data-t="ui.countUnits.2"></span></div>
+          <div><b data-c="s">00</b><span data-t="ui.countUnits.3"></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Программа дня: гармошка раскрывается при прокрутке -->
+  <section class="prog table" id="prog">
+    <div class="prog-head rv"><p class="script" data-t="programTitle"></p><p class="caps" data-t="_.dateLong"></p></div>
+    <div class="acc" id="acc"></div>
+  </section>
+
+  <!-- 5. Карточка ответа: ответы уходят на почту (data.js → rsvp.email) -->
+  <section class="rsvp table" id="rsvp">
+    <div class="rsvp-card slide" data-from="0" data-r="-1"><div class="rsvp-in paper" data-deckle="1.4">
+      <div class="stamp" aria-hidden="true"><div><svg viewBox="0 0 100 100"><path d="M50 86 C30 70 10 56 12 34 C14 18 32 12 44 24 C47 27 49 30 50 33 C52 28 56 22 62 19 C76 13 90 22 88 38 C86 58 66 72 50 86 Z"/></svg></div></div>
+      <p class="script rsvp-t" data-t="rsvpTitle"></p>
+      <p class="lead"><span data-t="ui.rsvpLead"></span> <b data-t="rsvp.until"></b></p>
+      <form id="rsvpForm" novalidate>
+        <label class="fld"><span data-t="ui.fName"></span><input name="name" autocomplete="name" required></label>
+        <fieldset>
+          <legend data-t="ui.fAttend"></legend>
+          <label class="chk"><input type="radio" name="attend" data-val="ui.attendYes" required><i></i><span data-t="ui.attendYes"></span></label>
+          <label class="chk"><input type="radio" name="attend" data-val="ui.attendNo"><i></i><span data-t="ui.attendNo"></span></label>
+        </fieldset>
+        <fieldset>
+          <legend data-t="ui.fSide"></legend>
+          <div class="chk-row">
+            <label class="chk"><input type="radio" name="side" data-val="ui.sideGroom"><i></i><span data-t="ui.sideGroom"></span></label>
+            <label class="chk"><input type="radio" name="side" data-val="ui.sideBride"><i></i><span data-t="ui.sideBride"></span></label>
+          </div>
+        </fieldset>
+        <label class="fld"><span data-t="ui.fCount"></span><input name="count" type="number" inputmode="numeric" min="1" max="99" data-ph="ui.countPlaceholder"></label>
+        <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="form-err" id="formErr" hidden></p>
+        <button class="btn" type="submit" data-t="ui.send"></button>
+      </form>
+      <div class="done" id="rsvpDone" hidden>
+        <p class="script thanks" data-t="ui.thanks"></p>
+        <p class="lead" data-t="ui.thanksText"></p>
+      </div>
+    </div></div>
+  </section>
+
+  <!-- 6. Подвал: детский полароид на столе и имена -->
+  <footer class="foot table" id="foot">
+    <figure class="polaroid p-foot slide" data-from="0" data-r="-5"><i class="tape"></i><div class="crop"><img data-photo="kids" alt="" loading="lazy"></div></figure>
+    <p class="script foot-bye rv" data-t="closing"></p>
+    <p class="foot-names rv"><span data-t="_.first"></span> <i class="script">&amp;</i> <span data-t="_.second"></span></p>
+    <p class="small foot-date rv" data-t="_.dateDots"></p>
+  </footer>
+
+  <button class="music" id="music" type="button" hidden aria-label="Music"><i></i><i></i><i></i></button>
+</div>
+
+<script src="../doodles.js?v=7"></script>
+<script src="../sketches.js?v=7"></script>
+<script src="../app.js?v=7"></script>
+<script src="../gate.js?v=7"></script>
+</body>
+</html>
